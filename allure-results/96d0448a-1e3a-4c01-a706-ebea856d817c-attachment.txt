@@ -1,0 +1,8 @@
+2026-09-04 20:00:13 [info]: Clicking on locator('//span[text()=\'Deals\']')
+2026-09-04 20:00:16 [info]: Clicking on locator('//button[text()=\'Create\']')
+2026-09-04 20:00:16 [info]: Load all Workbook
+2026-09-04 20:00:16 [info]: Load Specific Sheet
+2026-09-04 20:00:16 [info]: Converting Excel sheet Test Data into JSON format
+2026-09-04 20:00:16 [info]: Entering Value in locator('#title') and value is Iphone
+2026-09-04 20:00:17 [info]: Entering Value in locator('//label[text()=\'Description\']/following-sibling::textarea') and value is this is an Iphone deal
+2026-09-04 20:00:18 [info]: Selecting locator('#stage') Dropdown won

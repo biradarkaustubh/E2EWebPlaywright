@@ -1,0 +1,10 @@
+2026-12-12 16:50:28 [info]: Clicking on locator('//span[text()=\'Companies\']')
+2026-12-12 16:50:30 [info]: Clicking on locator('//button[text()=\'Create\']')
+2026-12-12 16:50:31 [info]: Entering Value in locator('#name') and value is Tech System
+2026-12-12 16:50:33 [info]: Entering Value in getByPlaceholder('https://') and value is https://wwww.google.com
+2026-12-12 16:50:34 [info]: Entering Value in getByPlaceholder('Street address') and value is Pune
+2026-12-12 16:50:34 [info]: Entering Value in getByPlaceholder('City') and value is Pune
+2026-12-12 16:50:35 [info]: Entering Value in getByPlaceholder('State / Province') and value is MH
+2026-12-12 16:50:35 [info]: Entering Value in getByPlaceholder('Postal code') and value is 112233
+2026-12-12 16:50:36 [info]: Entering Value in getByPlaceholder('Email') and value is tech@google.com
+2026-12-12 16:50:36 [info]: Clicking on locator('//button[text()=\'Save\']')

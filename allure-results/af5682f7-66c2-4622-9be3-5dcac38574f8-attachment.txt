@@ -1,0 +1,7 @@
+2026-12-12 16:49:43 [info]: Create new User is on Contact Page Test Cases 
+2026-12-12 16:49:43 [info]: Clicking on locator('//span[text()=\'Contacts\']')
+2026-12-12 16:49:45 [info]: Clicking on locator('//button[text()=\'Create\']')
+2026-12-12 16:49:45 [info]: Entering Value in locator('#first-name') and value is Lorenzo
+2026-12-12 16:49:47 [info]: Entering Value in locator('#last-name') and value is Medhurst
+2026-12-12 16:49:47 [info]: Entering Value in getByPlaceholder('Email') and value is Meredith_Weimann@yahoo.com
+2026-12-12 16:49:48 [info]: Clicking on locator('//button[text()=\'Save\']')

@@ -1,0 +1,4 @@
+2026-09-04 19:39:21 [info]: Clicking on getByText('Companies')
+2026-09-04 19:39:23 [info]: Clicking on getByRole('button', { name: 'Create' })
+2026-09-04 19:39:23 [info]: Entering Value in locator('//label[text()=\'Name\']/following-sibling::div/descendant::input') and value is Tech System
+2026-09-04 19:39:24 [info]: Entering Value in locator('input[name=\'url\']') and value is https://wwww.google.com

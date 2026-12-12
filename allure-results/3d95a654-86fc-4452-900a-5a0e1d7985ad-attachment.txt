@@ -1,0 +1,10 @@
+2026-12-12 16:50:38 [info]: Clicking on locator('//span[text()=\'Deals\']')
+2026-12-12 16:50:39 [info]: Clicking on locator('//button[text()=\'Create\']')
+2026-12-12 16:50:40 [info]: Load all Workbook
+2026-12-12 16:50:40 [info]: Load Specific Sheet
+2026-12-12 16:50:40 [info]: Converting Excel sheet Test Data into JSON format
+2026-12-12 16:50:40 [info]: Entering Value in locator('#title') and value is Iphone
+2026-12-12 16:50:40 [info]: Entering Value in locator('//label[text()=\'Description\']/following-sibling::textarea') and value is this is an Iphone deal
+2026-12-12 16:50:41 [info]: Selecting locator('#stage') Dropdown Won
+2026-12-12 16:50:41 [info]: Entering Value in locator('//label[text()=\'Next Steps\']/following-sibling::textarea') and value is Next Samsung Deals
+2026-12-12 16:50:42 [info]: Clicking on locator('//button[text()=\'Save\']')

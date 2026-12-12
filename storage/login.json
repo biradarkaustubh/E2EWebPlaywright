@@ -1,0 +1,69 @@
+{
+  "cookies": [
+    {
+      "name": "g_state",
+      "value": "{\"i_l\":0,\"i_ll\":1797074416415,\"i_b\":\"BK6VUWqgO6bPS8OgefYGT8ZLlw5CrRaJRC9B2w+y95A\",\"i_e\":{\"enable_itp_optimization\":24},\"i_et\":1797074416415}",
+      "domain": "ui.freecrm.com",
+      "path": "/",
+      "expires": 1812626416,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "NivBwTqcK7mtjCjhF4YG2xNun5dxGt.kMgUo.oLGGKw-1797074418.3429189-1.0.1.1-95Y1kdLr0AyLNbQB_LbDqsYxv2qKdRvvdXl8ctez5hhsLkP9uC1I0hOkjO.jfA3GJKO3YWqFPjanaBGr5vtstx_kvs1vEQtq47bc44LJVsTckQrQOK9.wYNGDJ1u8_8e",
+      "domain": ".onesignal.com",
+      "path": "/",
+      "expires": 1797076218.337937,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://freecrm.com",
+      "_crHasCrossSiteAncestor": true
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://ui.freecrm.com",
+      "localStorage": [
+        {
+          "name": "os_jwt_required",
+          "value": "not_required"
+        },
+        {
+          "name": "fc_ui_theme",
+          "value": "default"
+        },
+        {
+          "name": "os_pageViews",
+          "value": "1"
+        },
+        {
+          "name": "userConsent",
+          "value": "false"
+        },
+        {
+          "name": "os_optedOut",
+          "value": "false"
+        },
+        {
+          "name": "auth_token",
+          "value": "63a58db670798eeec95f394c5b01cc8248700470"
+        },
+        {
+          "name": "fc_dark_mode",
+          "value": "false"
+        },
+        {
+          "name": "os_feature_flags",
+          "value": "[\"sdk_background_threading\",\"sdk_custom_logging\",\"sdk_dispatcher_bootstrap\",\"sdk_event_device_gesture\"]"
+        },
+        {
+          "name": "version",
+          "value": "1.1.53"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+services:
+  playwright-test:
+    build:
+      dockerfile: Dockerfile
+    container_name: freecrmcontainer
+
+    environment:
+      BROWSER: ${BROWSER:-chromium}
+
+    command: npx playwright test --project=$BROWSER

@@ -1,0 +1,1 @@
+2026-09-04 20:06:11 [info]: Clicking on locator('//span[text()=\'Deals\']')

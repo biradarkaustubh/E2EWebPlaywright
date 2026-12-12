@@ -1,0 +1,195 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: DealsPageTest.spec.js >> @e2e @Regression @deals Create new Deals
+- Location: tests\DealsPageTest.spec.js:14:5
+
+# Error details
+
+```
+Test timeout of 60000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - navigation "Main navigation" [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - img "FreeCRM" [ref=e7]
+        - generic [ref=e8]: FreeCRM
+      - button "Collapse navigation" [ref=e9] [cursor=pointer]
+    - list [ref=e14]:
+      - listitem [ref=e15]:
+        - link "Home" [ref=e16] [cursor=pointer]:
+          - /url: /
+      - listitem [ref=e22]:
+        - link "Contacts" [ref=e23] [cursor=pointer]:
+          - /url: /contacts
+      - listitem [ref=e31]:
+        - link "Companies" [ref=e32] [cursor=pointer]:
+          - /url: /companies
+      - listitem [ref=e43]:
+        - link "Calendar" [ref=e44] [cursor=pointer]:
+          - /url: /calendar
+      - listitem [ref=e58]:
+        - link "Deals" [ref=e59] [cursor=pointer]:
+          - /url: /deals
+      - listitem [ref=e65]:
+        - link "Tasks" [ref=e66] [cursor=pointer]:
+          - /url: /tasks
+      - listitem [ref=e72]:
+        - link "Cases" [ref=e73] [cursor=pointer]:
+          - /url: /cases
+      - listitem [ref=e79]:
+        - link "Calls" [ref=e80] [cursor=pointer]:
+          - /url: /calls
+      - listitem [ref=e85]:
+        - link "Email" [ref=e86] [cursor=pointer]:
+          - /url: /email
+      - listitem [ref=e92]:
+        - link "Documents" [ref=e93] [cursor=pointer]:
+          - /url: /documents
+      - listitem [ref=e98]:
+        - link "Campaigns" [ref=e99] [cursor=pointer]:
+          - /url: /campaigns
+      - listitem [ref=e105]:
+        - link "Forms" [ref=e106] [cursor=pointer]:
+          - /url: /forms
+      - listitem [ref=e115]:
+        - link "Reports" [ref=e116] [cursor=pointer]:
+          - /url: /reports
+      - listitem [ref=e123]:
+        - link "Products" [ref=e124] [cursor=pointer]:
+          - /url: /products
+      - listitem [ref=e132]:
+        - link "Invoices" [ref=e133] [cursor=pointer]:
+          - /url: /invoices
+    - link "Settings" [ref=e141] [cursor=pointer]:
+      - /url: /settings
+  - generic [ref=e147]:
+    - banner [ref=e148]:
+      - generic "Soft Tech enterprises" [ref=e149]:
+        - strong [ref=e150]: Soft Tech enterprises
+      - generic [ref=e151]:
+        - 'button "Balance: $0.00" [ref=e152] [cursor=pointer]':
+          - generic [ref=e153]: "Balance:"
+          - generic [ref=e154]: $0.00
+        - link "Free account" [ref=e155] [cursor=pointer]:
+          - /url: /settings/billing/plan
+        - search [ref=e163]:
+          - searchbox "Search" [ref=e164]
+        - button "Pinned Records" [ref=e166] [cursor=pointer]
+        - button "Last accessed" [ref=e171] [cursor=pointer]
+        - button "Rubbish Bin" [ref=e176] [cursor=pointer]
+        - button "Support" [ref=e183] [cursor=pointer]
+        - button "User menu" [ref=e187] [cursor=pointer]:
+          - generic [ref=e188]: PP
+    - generic [ref=e190]:
+      - generic [ref=e191]:
+        - heading "New Deal" [level=2] [ref=e192]
+        - generic [ref=e193]:
+          - button "Cancel" [ref=e194] [cursor=pointer]
+          - button "Save" [ref=e195] [cursor=pointer]
+      - generic [ref=e198]:
+        - generic [ref=e200]:
+          - generic [ref=e201]: Title*
+          - textbox "Title" [ref=e203]: Iphone
+        - generic [ref=e205]:
+          - generic [ref=e206]: Access
+          - generic [ref=e207]:
+            - button "Public" [ref=e208] [cursor=pointer]
+            - button "Select users allowed access." [ref=e214] [cursor=pointer]
+        - generic [ref=e219]:
+          - generic [ref=e220]: Assigned To
+          - button [ref=e222] [cursor=pointer]:
+            - generic [ref=e224]:
+              - text: Praful Pawar
+              - button "Delete" [ref=e225]
+        - generic [ref=e232]:
+          - generic [ref=e233]: Company
+          - button "Search" [ref=e235] [cursor=pointer]
+        - generic [ref=e241]:
+          - generic [ref=e242]: Products
+          - generic [ref=e243]: Search
+        - generic [ref=e246]:
+          - generic [ref=e247]: Contacts
+          - generic [ref=e248]: Search
+        - generic [ref=e251]:
+          - generic [ref=e252]: Close Date
+          - textbox "Close Date" [ref=e254]
+        - generic [ref=e256]:
+          - generic [ref=e257]: Tags
+          - textbox "Add tags…" [ref=e259]
+        - generic [ref=e261]:
+          - generic [ref=e262]: Description
+          - textbox [active] [ref=e263]: this is an Iphone deal
+        - generic [ref=e266]:
+          - generic [ref=e267]: Probability
+          - generic [ref=e268]:
+            - spinbutton "Probability" [ref=e269]
+            - generic: "%"
+        - generic [ref=e271]:
+          - generic [ref=e272]: Amount
+          - generic [ref=e273]:
+            - generic: USD
+            - spinbutton "Amount" [ref=e274]
+        - generic [ref=e276]:
+          - generic [ref=e277]: Commission
+          - generic [ref=e278]:
+            - generic: USD
+            - spinbutton "Commission" [ref=e279]
+        - generic [ref=e281]:
+          - generic [ref=e282]: Stage
+          - combobox "Stage" [ref=e284] [cursor=pointer]:
+            - option "Select Stage" [selected]
+            - option "Prospect"
+            - option "Qualify"
+            - option "Research"
+            - option "Quote"
+            - option "Negotiate"
+            - option "Won"
+            - option "Lost"
+        - generic [ref=e286]:
+          - generic [ref=e287]: Closed
+          - checkbox [ref=e289]
+        - generic [ref=e291]:
+          - generic [ref=e292]: Status
+          - combobox "Status" [ref=e294] [cursor=pointer]:
+            - option "Select Status" [selected]
+            - option "New"
+            - option "Active"
+            - option "Inactive"
+            - option "On Hold"
+            - option "Terminated"
+            - option "Hot"
+        - generic [ref=e296]:
+          - generic [ref=e297]: Next Steps
+          - textbox [ref=e298]
+        - generic [ref=e300]:
+          - generic [ref=e301]: Type
+          - combobox "Type" [ref=e303] [cursor=pointer]:
+            - option "Select Type" [selected]
+            - option "New"
+            - option "Old"
+            - option "Opportunity"
+            - option "Priority"
+        - generic [ref=e305]:
+          - generic [ref=e306]: Source
+          - combobox "Source" [ref=e308] [cursor=pointer]:
+            - option "Select Source" [selected]
+            - option "Partner"
+            - option "Word of Mouth"
+            - option "Referral"
+            - option "Existing Customer"
+            - option "Online"
+        - generic [ref=e310]:
+          - generic [ref=e311]: Identifier
+          - textbox "Identifier" [ref=e313]
+```
